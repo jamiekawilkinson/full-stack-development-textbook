@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ page.title | escape }}</title>
+<meta name="claude:search" content="A one-page beginner lesson on full-stack development that follows an online order from front end to back end to database. Includes three pillars and a quick knowledge check. Scrolling page with section links.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+</head>
+<body>
+<nav aria-label="Sections"><a href="#what">The big picture</a><a href="#ends">The layers</a><a href="#order">Follow an order</a><a href="#cycle">Another example</a><a href="#pillars">Three pillars</a><a href="#check">Knowledge check</a></nav>
+<main>
+{{ content }}
+</main>
+</body>
+</html>
